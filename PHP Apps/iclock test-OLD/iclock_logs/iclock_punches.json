@@ -1,0 +1,22 @@
+[
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-09-29 13:44:08",
+        "timestamp": "2026-09-29 13:44:08",
+        "status": "3",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-09-29 13:44:13"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-09-29 13:44:55",
+        "timestamp": "2026-09-29 13:44:55",
+        "status": "3",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-09-29 13:45:00"
+    }
+]

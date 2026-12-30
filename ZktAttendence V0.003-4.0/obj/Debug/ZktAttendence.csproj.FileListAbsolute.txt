@@ -139,7 +139,6 @@ D:\CODE\Zkt-Attendence_Software\ZktAttendence V0.003-4.0\bin\Debug\ZktAttendence
 D:\CODE\Zkt-Attendence_Software\ZktAttendence V0.003-4.0\bin\Debug\ZktAttendence.pdb
 D:\CODE\Zkt-Attendence_Software\ZktAttendence V0.003-4.0\bin\Debug\Oracle.DataAccess.dll
 D:\CODE\Zkt-Attendence_Software\ZktAttendence V0.003-4.0\bin\Debug\Interop.zkemkeeper.dll
-D:\CODE\Zkt-Attendence_Software\ZktAttendence V0.003-4.0\obj\Debug\ZktAttendence.csproj.AssemblyReference.cache
 D:\CODE\Zkt-Attendence_Software\ZktAttendence V0.003-4.0\obj\Debug\Interop.zkemkeeper.dll
 D:\CODE\Zkt-Attendence_Software\ZktAttendence V0.003-4.0\obj\Debug\ZktAttendence.csproj.ResolveComReference.cache
 D:\CODE\Zkt-Attendence_Software\ZktAttendence V0.003-4.0\obj\Debug\ZktAttendence.Properties.Resources.resources
@@ -152,3 +151,4 @@ D:\CODE\Zkt-Attendence_Software\ZktAttendence V0.003-4.0\obj\Debug\ZktAttendence
 D:\CODE\Zkt-Attendence_Software\ZktAttendence V0.003-4.0\obj\Debug\ZktAttendence.csproj.CopyComplete
 D:\CODE\Zkt-Attendence_Software\ZktAttendence V0.003-4.0\obj\Debug\ZktAttendence.exe
 D:\CODE\Zkt-Attendence_Software\ZktAttendence V0.003-4.0\obj\Debug\ZktAttendence.pdb
+D:\CODE\Zkt-Attendence_Software\ZktAttendence V0.003-4.0\obj\Debug\ZktAttendence.csproj.AssemblyReference.cache

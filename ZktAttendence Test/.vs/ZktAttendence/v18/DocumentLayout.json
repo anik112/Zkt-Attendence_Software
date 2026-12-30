@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CODE\\Zkt-Attendence_Software\\ZktAttendence Test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23CC493E-A1AA-4B46-9BF9-937E35F687F3}|ZktAttendence.csproj|D:\\CODE\\Zkt-Attendence_Software\\ZktAttendence Test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CC493E-A1AA-4B46-9BF9-937E35F687F3}|ZktAttendence.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CC493E-A1AA-4B46-9BF9-937E35F687F3}|ZktAttendence.csproj|d:\\code\\zkt-attendence_software\\zktattendence test\\core\\corezktclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CC493E-A1AA-4B46-9BF9-937E35F687F3}|ZktAttendence.csproj|solutionrelative:core\\corezktclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CC493E-A1AA-4B46-9BF9-937E35F687F3}|ZktAttendence.csproj|D:\\CODE\\Zkt-Attendence_Software\\ZktAttendence Test\\test\\windowfrom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CC493E-A1AA-4B46-9BF9-937E35F687F3}|ZktAttendence.csproj|solutionrelative:test\\windowfrom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CC493E-A1AA-4B46-9BF9-937E35F687F3}|ZktAttendence.csproj|D:\\CODE\\Zkt-Attendence_Software\\ZktAttendence Test\\test\\windowfrom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23CC493E-A1AA-4B46-9BF9-937E35F687F3}|ZktAttendence.csproj|solutionrelative:test\\windowfrom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CoreZktClass.cs",
+              "DocumentMoniker": "D:\\CODE\\Zkt-Attendence_Software\\ZktAttendence Test\\Core\\CoreZktClass.cs",
+              "RelativeDocumentMoniker": "Core\\CoreZktClass.cs",
+              "ToolTip": "D:\\CODE\\Zkt-Attendence_Software\\ZktAttendence Test\\Core\\CoreZktClass.cs",
+              "RelativeToolTip": "Core\\CoreZktClass.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAswFgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T06:22:48.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WindowFrom.cs",
+              "DocumentMoniker": "D:\\CODE\\Zkt-Attendence_Software\\ZktAttendence Test\\Test\\WindowFrom.cs",
+              "RelativeDocumentMoniker": "Test\\WindowFrom.cs",
+              "ToolTip": "D:\\CODE\\Zkt-Attendence_Software\\ZktAttendence Test\\Test\\WindowFrom.cs",
+              "RelativeToolTip": "Test\\WindowFrom.cs",
+              "ViewState": "AQIAAAsBAAAAAAAAAAAAABwBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-07-21T06:22:48.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WindowFrom.cs [Design]",
+              "DocumentMoniker": "D:\\CODE\\Zkt-Attendence_Software\\ZktAttendence Test\\Test\\WindowFrom.cs",
+              "RelativeDocumentMoniker": "Test\\WindowFrom.cs",
+              "ToolTip": "D:\\CODE\\Zkt-Attendence_Software\\ZktAttendence V0.003\\Test\\WindowFrom.cs [Design]",
+              "RelativeToolTip": "..\\ZktAttendence V0.003\\Test\\WindowFrom.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-07-21T06:22:48.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CODE\\Zkt-Attendence_Software\\ZktAttendence Test\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\CODE\\Zkt-Attendence_Software\\ZktAttendence Test\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T06:22:48.127Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

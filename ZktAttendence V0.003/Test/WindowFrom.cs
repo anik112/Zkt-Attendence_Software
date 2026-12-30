@@ -2,11 +2,15 @@
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Drawing;
+using System.Globalization;
 using System.IO;
 using System.Windows.Forms;
 using zkemkeeper;
 using ZktAttendence.Core_Service;
 using ZktAttendence.Utilitis;
+
+using System.Threading;
+using System.Runtime.InteropServices;
 
 namespace ZktAttendence.Test
 {
@@ -18,10 +22,26 @@ namespace ZktAttendence.Test
         private String zktFilePath = String.Empty; // Declare for file location
         private String workToDate = String.Empty; // declare to date variable
         private String workFromDate = String.Empty; // decalre from date variable
+        private String workToTime = String.Empty;
+        private String workFromTime = String.Empty;
+        private DateTime workToTimePart;
+        private DateTime workFromTimePart;
         private bool isClear = false;
         private List<MachineSelector> getMachineList = new List<MachineSelector>(); // call the array for store device info
         private List<MachineSelector> selectedMachineList = new List<MachineSelector>(); // call the array for store device info
         private CheckBox[] box;
+        private DateTime finalFormat;
+        private string connectionString =
+                "Host=127.0.0.1;" +
+                "Port=7496;" +
+                "Database=biotime;" +
+                "Username=postgres;" +
+                "Password=zktAdmin123;";
+
+
+        private bool _downloadRunning = false;
+        private const int DEVICE_BATCH_SIZE = 5;
+        private readonly object _logLock = new object();
 
         public WindowFrom(String setupFilePath)
         {
@@ -33,38 +53,562 @@ namespace ZktAttendence.Test
             txtDateOfRTA.Text = DateTime.Now.ToString("dd/MM/yyyy");
         }
 
+        //private void dgnBtnProcess_Click(object sender, EventArgs e)
+        //{
+        //    /*
+        //     * Check From date is not empty
+        //     * Check To date is not empty
+        //     * Chekc from date month is not upper then to date month
+        //     */
+
+        //    if ((txtFromDate.Text != String.Empty)
+        //        && (txtToDate.Text != String.Empty)
+        //        && (int.Parse(txtFromDate.Text.Substring(3, 2)) <= int.Parse(txtToDate.Text.Substring(3, 2)))
+        //    )
+        //    {
+
+        //        if ((txtFromTime.Text != String.Empty)
+        //            && (txtToTime.Text != String.Empty))
+        //        {
+        //            workToTime = txtToTime.Text;
+        //            workFromTime = txtFromTime.Text;
+
+        //            workToTimePart = DateTime.ParseExact(workToTime, "HH:mm:ss",
+        //                                CultureInfo.InvariantCulture);
+        //            workFromTimePart = DateTime.ParseExact(workFromTime, "HH:mm:ss",
+        //                                CultureInfo.InvariantCulture);
+
+        //        }
+
+
+        //        Console.WriteLine("In-String Format");
+        //        Console.WriteLine("From Date: " + txtFromDate.Text.Substring(0, 2));
+        //        setSelectedMachineList();
+        //        int errorStatus = processStart();
+        //        if (errorStatus == 1001)
+        //        {
+        //            setMsgInBox("\nPlease set the date between 30 days.");
+        //        }
+        //        else if (errorStatus == 1021)
+        //        {
+        //            setMsgInBox("\nInternal error occurred when data registering in file.");
+        //        }
+        //    }
+        //    else
+        //    {
+        //        setMsgInBox("\nPlease set the date properly and try again.");
+        //    }
+
+        //}
+
+
+        // ================ Add new process code 28-Dec-2026 ===========================
+        private void WriteDownloadLog(string message)
+        {
+            try
+            {
+                string logDirectory = @"D:\DATA";
+
+                if (!Directory.Exists(logDirectory))
+                {
+                    Directory.CreateDirectory(logDirectory);
+                }
+
+                string logFile = Path.Combine(
+                    logDirectory,
+                    "ZKT_Download_Log.txt"
+                );
+
+                string logMessage =
+                    DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss")
+                    + " - "
+                    + message
+                    + Environment.NewLine;
+
+                lock (_logLock)
+                {
+                    File.AppendAllText(logFile, logMessage);
+                }
+            }
+            catch (Exception ex)
+            {
+                System.Diagnostics.Debug.WriteLine(
+                    "Download log error: " + ex.Message
+                );
+            }
+        }
+
+
+
+        private void SetStatusSafe(string message)
+        {
+            try
+            {
+                if (this.IsDisposed || !this.IsHandleCreated)
+                    return;
+
+                if (this.InvokeRequired)
+                {
+                    this.BeginInvoke(new Action(() =>
+                    {
+                        if (!this.IsDisposed)
+                        {
+                            setMsgInBox(message + Environment.NewLine);
+                        }
+                    }));
+                }
+                else
+                {
+                    setMsgInBox(message + Environment.NewLine);
+                }
+            }
+            catch (ObjectDisposedException)
+            {
+                // Form has already been disposed.
+            }
+            catch (InvalidOperationException ex)
+            {
+                System.Diagnostics.Debug.WriteLine(
+                    "Status update error: " + ex.Message
+                );
+            }
+        }
+
+
+        private bool TryParseAttendanceDate(
+                                string dateText,
+                                out DateTime attendanceDate)
+        {
+            attendanceDate = DateTime.MinValue;
+
+            if (string.IsNullOrWhiteSpace(dateText))
+                return false;
+
+            return DateTime.TryParseExact(
+                dateText.Trim(),
+                "dd/MM/yyyy HH:mm:ss",
+                CultureInfo.InvariantCulture,
+                DateTimeStyles.None,
+                out attendanceDate
+            );
+        }
+
+        private int ProcessDevicesInBatches(
+            DateTime fromDate,
+            DateTime toDate,
+            List<MachineSelector> devices,
+            bool clearMode)
+        {
+            string outputDirectory = @"D:\DATA";
+
+            Directory.CreateDirectory(outputDirectory);
+
+            string fileName = clearMode
+                ? DateTime.Now.ToString("ddMMyyyyHHmmss") + "-CL.txt"
+                : toDate.ToString("ddMMyyyy") +
+                  DateTime.Now.ToString("HHmmss") + ".txt";
+
+            string filePath = Path.Combine(outputDirectory, fileName);
+
+            int successfulDevices = 0;
+            int failedDevices = 0;
+            long totalRecords = 0;
+
+            int totalBatches = (int)Math.Ceiling(
+                devices.Count / (double)DEVICE_BATCH_SIZE);
+
+            WriteDownloadLog("DOWNLOAD START: " + devices.Count + " devices");
+            SetStatusSafe("Output file: " + filePath);
+
+            try
+            {
+                using (StreamWriter writer = new StreamWriter(
+                    filePath,
+                    false,
+                    System.Text.Encoding.UTF8,
+                    65536))
+                {
+                    for (int batch = 0; batch < totalBatches; batch++)
+                    {
+                        int start = batch * DEVICE_BATCH_SIZE;
+
+                        int end = Math.Min(
+                            start + DEVICE_BATCH_SIZE,
+                            devices.Count);
+
+                        SetStatusSafe(
+                            "========== BATCH " +
+                            (batch + 1) + "/" + totalBatches +
+                            " ==========");
+
+                        WriteDownloadLog(
+                            "BATCH START: " + (batch + 1));
+
+                        for (int i = start; i < end; i++)
+                        {
+                            MachineSelector device = devices[i];
+
+                            string ip = device.getIpAddress();
+
+                            int machineNumber =
+                                device.getMachineNumber();
+
+                            CZKEM deviceCom = null;
+
+                            Core.CoreZktClass deviceZkt = null;
+
+                            bool connected = false;
+
+                            Stopwatch stopwatch = Stopwatch.StartNew();
+
+                            try
+                            {
+                                SetStatusSafe(
+                                    "Connecting: " + ip +
+                                    " | Machine: " + machineNumber);
+
+                                WriteDownloadLog(
+                                    "CONNECT START: " + ip);
+
+                                // Create separate COM instance per device.
+                                deviceCom = new CZKEM();
+
+                                deviceZkt = new Core.CoreZktClass();
+
+                                connected = deviceZkt.GetConnection(
+                                    deviceCom,
+                                    ip,
+                                    device.getPortNumber(),
+                                    device.getcomPass());
+
+                                stopwatch.Stop();
+
+                                WriteDownloadLog(
+                                    "CONNECT END: " + ip +
+                                    " | Connected: " + connected +
+                                    " | Time: " + stopwatch.Elapsed);
+
+                                if (!connected)
+                                {
+                                    failedDevices++;
+
+                                    int sdkError = 0;
+
+                                    try
+                                    {
+                                        deviceCom.GetLastError(ref sdkError);
+                                    }
+                                    catch
+                                    {
+                                        // Error code unavailable.
+                                    }
+
+                                    SetStatusSafe(
+                                        "CONNECTION FAILED: " + ip +
+                                        " | SDK Error: " + sdkError);
+
+                                    continue;
+                                }
+
+                                SetStatusSafe(
+                                    "Connected: " + ip);
+
+                                // Retrieve attendance.
+                                stopwatch.Restart();
+
+                                WriteDownloadLog(
+                                    "ATTENDANCE START: " + ip);
+
+                                ICollection<AttendenceInfo> attendance =
+                                    deviceZkt.GetAttendenceLogData(
+                                        deviceCom,
+                                        machineNumber);
+
+                                stopwatch.Stop();
+
+                                int recordCount = 0;
+
+                                if (attendance != null)
+                                {
+                                    foreach (AttendenceInfo record in attendance)
+                                    {
+                                        DateTime punchDateTime;
+
+                                        if (!TryParseAttendanceDate(
+                                            record.DateTimeRecord,
+                                            out punchDateTime))
+                                        {
+                                            WriteDownloadLog(
+                                                "INVALID ATTENDANCE DATE: " +
+                                                ip + " | " +
+                                                record.DateTimeRecord);
+
+                                            continue;
+                                        }
+
+                                        // Backup mode: all attendance records.
+                                        // Normal mode: selected date range.
+                                        if (!clearMode)
+                                        {
+                                            if (punchDateTime.Date < fromDate.Date ||
+                                                punchDateTime.Date > toDate.Date)
+                                            {
+                                                continue;
+                                            }
+                                        }
+
+                                        string outputLine =
+                                            record.MachineNumber + ":" +
+                                            record.IndRegID.ToString().PadLeft(10, '0') +
+                                            ":" +
+                                            punchDateTime.ToString("yyyyMMdd") +
+                                            ":" +
+                                            punchDateTime.ToString("HHmmss") +
+                                            ":11";
+
+                                        writer.WriteLine(outputLine);
+
+                                        recordCount++;
+                                    }
+                                }
+
+                                writer.Flush();
+
+                                totalRecords += recordCount;
+
+                                successfulDevices++;
+
+                                SetStatusSafe(
+                                    "SUCCESS: " + ip +
+                                    " | Records: " + recordCount +
+                                    " | Retrieval: " + stopwatch.Elapsed);
+
+                                WriteDownloadLog(
+                                    "ATTENDANCE END: " + ip +
+                                    " | Records: " + recordCount +
+                                    " | Time: " + stopwatch.Elapsed);
+                            }
+                            catch (Exception ex)
+                            {
+                                failedDevices++;
+
+                                SetStatusSafe(
+                                    "DEVICE ERROR: " + ip +
+                                    " | " + ex.Message);
+
+                                WriteDownloadLog(
+                                    "DEVICE ERROR: " + ip +
+                                    " | " + ex);
+                            }
+                            finally
+                            {
+                                // Always disconnect before releasing the COM object.
+                                if (connected && deviceZkt != null && deviceCom != null)
+                                {
+                                    try
+                                    {
+                                        deviceZkt.Disconnect(deviceCom);
+
+                                        WriteDownloadLog(
+                                            "DISCONNECTED: " + ip);
+                                    }
+                                    catch (Exception ex)
+                                    {
+                                        WriteDownloadLog(
+                                            "DISCONNECT ERROR: " + ip +
+                                            " | " + ex.Message);
+                                    }
+                                }
+
+                                // Release this device's COM wrapper.
+                                if (deviceCom != null &&
+                                    Marshal.IsComObject(deviceCom))
+                                {
+                                    try
+                                    {
+                                        Marshal.ReleaseComObject(deviceCom);
+                                    }
+                                    catch (Exception ex)
+                                    {
+                                        WriteDownloadLog(
+                                            "COM RELEASE ERROR: " +
+                                            ip + " | " + ex.Message);
+                                    }
+                                }
+
+                                deviceCom = null;
+                                deviceZkt = null;
+                            }
+                        }
+
+                        writer.Flush();
+
+                        WriteDownloadLog(
+                            "BATCH END: " + (batch + 1));
+
+                        SetStatusSafe(
+                            "Batch " + (batch + 1) + " completed.");
+
+                        // Recovery interval between batches.
+                        if (batch < totalBatches - 1)
+                            Thread.Sleep(1000);
+                    }
+                }
+
+                WriteDownloadLog("DOWNLOAD FINISHED");
+
+                SetStatusSafe("--------------------------------");
+                SetStatusSafe("Total Devices: " + devices.Count);
+                SetStatusSafe("Successful: " + successfulDevices);
+                SetStatusSafe("Failed: " + failedDevices);
+                SetStatusSafe("Total Records: " + totalRecords);
+                SetStatusSafe("Output: " + filePath);
+                SetStatusSafe("--------------------------------");
+
+                return failedDevices == 0 ? 0 : 1021;
+            }
+            catch (Exception ex)
+            {
+                WriteDownloadLog("FILE ERROR: " + ex);
+
+                SetStatusSafe("FILE ERROR: " + ex.Message);
+
+                return 1021;
+            }
+        }
+
         private void dgnBtnProcess_Click(object sender, EventArgs e)
         {
-            /*
-             * Check From date is not empty
-             * Check To date is not empty
-             * Chekc from date month is not upper then to date month
-             */
+            if (_downloadRunning)
+                return;
 
-            if ((txtFromDate.Text != String.Empty)
-                && (txtToDate.Text != String.Empty)
-                && (int.Parse(txtFromDate.Text.Substring(3, 2)) <= int.Parse(txtToDate.Text.Substring(3, 2)))
-            )
+            DateTime fromDate;
+            DateTime toDate;
+
+            if (!DateTime.TryParseExact(
+                txtFromDate.Text.Trim(),
+                "dd/MM/yyyy",
+                CultureInfo.InvariantCulture,
+                DateTimeStyles.None,
+                out fromDate))
             {
-                Console.WriteLine("In-String Format");
-                Console.WriteLine("From Date: "+txtFromDate.Text.Substring(0, 2));
-                setSelectedMachineList();
-                int errorStatus = processStart();
-                if (errorStatus == 1001)
-                {
-                    setMsgInBox("\nPlease set the date between 30 days.");
-                }
-                else if (errorStatus == 1021)
-                {
-                    setMsgInBox("\nInternal error occurred when data registering in file.");
-                }
-            }
-            else
-            {
-                setMsgInBox("\nPlease set the date properly and try again.");
+                MessageBox.Show("Invalid From Date.");
+                return;
             }
 
+            if (!DateTime.TryParseExact(
+                txtToDate.Text.Trim(),
+                "dd/MM/yyyy",
+                CultureInfo.InvariantCulture,
+                DateTimeStyles.None,
+                out toDate))
+            {
+                MessageBox.Show("Invalid To Date.");
+                return;
+            }
+
+            if (toDate < fromDate)
+            {
+                MessageBox.Show("To Date cannot be earlier than From Date.");
+                return;
+            }
+
+            if ((toDate - fromDate).Days > 30)
+            {
+                MessageBox.Show("Please select a maximum 31-day date range.");
+                return;
+            }
+
+            if (!string.IsNullOrWhiteSpace(txtFromTime.Text) ||
+                !string.IsNullOrWhiteSpace(txtToTime.Text))
+            {
+                if (!DateTime.TryParseExact(
+                        txtFromTime.Text.Trim(),
+                        "HH:mm:ss",
+                        CultureInfo.InvariantCulture,
+                        DateTimeStyles.None,
+                        out workFromTimePart) ||
+                    !DateTime.TryParseExact(
+                        txtToTime.Text.Trim(),
+                        "HH:mm:ss",
+                        CultureInfo.InvariantCulture,
+                        DateTimeStyles.None,
+                        out workToTimePart))
+                {
+                    MessageBox.Show("Invalid time format.");
+                    return;
+                }
+            }
+
+            setSelectedMachineList();
+
+            List<MachineSelector> devices =
+                new List<MachineSelector>(selectedMachineList);
+
+            if (devices.Count == 0)
+            {
+                MessageBox.Show("No devices found.");
+                return;
+            }
+
+            _downloadRunning = true;
+            dgnBtnProcess.Enabled = false;
+
+            bool clearMode = isClear;
+
+            txtShowMsg.AppendText(
+                Environment.NewLine + "Starting download..." +
+                Environment.NewLine);
+
+            Thread worker = new Thread(() =>
+            {
+                int result = 1021;
+
+                try
+                {
+                    result = ProcessDevicesInBatches(
+                        fromDate,
+                        toDate,
+                        devices,
+                        clearMode);
+                }
+                catch (Exception ex)
+                {
+                    WriteDownloadLog("PROCESS ERROR: " + ex);
+                    SetStatusSafe("PROCESS ERROR: " + ex.Message);
+                }
+                finally
+                {
+                    if (!IsDisposed && IsHandleCreated)
+                    {
+                        try
+                        {
+                            BeginInvoke(new Action(() =>
+                            {
+                                _downloadRunning = false;
+                                dgnBtnProcess.Enabled = true;
+
+                                if (result == 0)
+                                    setMsgInBox("\r\nDownload completed successfully.\r\n");
+                                else
+                                    setMsgInBox("\r\nDownload finished with errors.\r\n");
+                            }));
+                        }
+                        catch
+                        {
+                            // Form may be closing.
+                        }
+                    }
+                }
+            });
+
+            worker.IsBackground = true;
+            worker.SetApartmentState(ApartmentState.STA);
+            worker.Start();
         }
+
+
+        // =============================================================================
 
 
         private void txtToDate_KeyPress(object sender, KeyPressEventArgs e)
@@ -144,10 +688,10 @@ namespace ZktAttendence.Test
 
                         if (zkt.GetConnection(objZktV2, selector.getIpAddress(), selector.getPortNumber()))
                         {
-                            if (zkt.clearLogData(objZktV2, selector.getMachineNumber()))
+                            /*if (zkt.clearLogData(objZktV2, selector.getMachineNumber()))
                             {
                                 MessageBox.Show("Device Log Clear Successfull");
-                            }
+                            }*/
                         }
                         else
                         {
@@ -175,7 +719,7 @@ namespace ZktAttendence.Test
 
         private int processStart()
         {
-            setMsgInBox("\n>> -- Into Process Function -- <<\n");
+            //setMsgInBox("\n>> -- Into Process Function -- <<\n");
             zkt = new Core.CoreZktClass(); // create object of Core class
             objZkt = new CZKEM(); // create object of Lib class
             String[] tempDateParts;
@@ -196,7 +740,7 @@ namespace ZktAttendence.Test
 
             Console.WriteLine("=>" + toDate);
 
-            
+
             while (!workDates[index].Equals(txtToDate.Text))
             {
                 fromdt = fromdt.AddDays(1);
@@ -207,9 +751,9 @@ namespace ZktAttendence.Test
                     return 1001;
                 }
                 Console.WriteLine("=>" + fromdt);
-                setMsgInBox("\n>> -- Make Index -- <<\n");
+                //setMsgInBox("\n>> -- Make Index -- <<\n");
             }
-            
+
 
             if (isClear)
             {
@@ -276,11 +820,18 @@ namespace ZktAttendence.Test
                                 String[] part = chekingData.Split(' '); // string like '19:54:20 2020/08/20'
                                 String[] datePart = part[0].Split('/'); // '2020/08/20' to {2020,08,20}
                                 String finalDateWithFormat = datePart[2] + datePart[1] + datePart[0];
+                                // New Add - 10-09-2026
+                                //DateTime date = new DateTime(int.Parse(datePart[2]), int.Parse(datePart[1]), int.Parse(datePart[0]));
+                                //string finalDateWithFormat = date.ToString("MM-dd-yyyy");
+
+
                                 String[] timePart = part[1].Split(':'); // '19:54:20' to {19,54,20}
                                 String finalTimeWithFormat = timePart[0] + timePart[1] + timePart[2];
+                                //String finalTimeWithFormat = part[1];
 
                                 writer.WriteLine($"{machinAttendence.MachineNumber}:{machinAttendence.IndRegID.ToString().PadLeft(10, '0')}:{finalDateWithFormat}:{finalTimeWithFormat}:11"); // chnage in 16-11-2020
-
+                                Console.WriteLine($"{machinAttendence.MachineNumber}:{machinAttendence.IndRegID.ToString().PadLeft(10, '0')}:{finalDateWithFormat}:{finalTimeWithFormat}:11");
+                                //writer.WriteLine($"{finalDateWithFormat} {finalTimeWithFormat} {machinAttendence.IndRegID.ToString()}");
                                 // last update - 17-11-2020
                                 /*foreach (UserInfo user in userList)
                                 {
@@ -302,7 +853,7 @@ namespace ZktAttendence.Test
                             {
                                 String chekingData = machinAttendence.DateTimeRecord;
 
-                                Console.WriteLine("Not Clear From Reg. Data: "+chekingData);
+                                //Console.WriteLine("Not Clear From Reg. Data: " + chekingData);
 
 
                                 bool isFalse = false;
@@ -310,16 +861,27 @@ namespace ZktAttendence.Test
                                 {
                                     if (chekingData.Contains(workDates[i]))
                                     {
-                                       
+
                                         //105:00020001990:20191125:195420:11
                                         String[] part = chekingData.Split(' '); // string like '19:54:20 2020/08/20' // 22/05/2021 07:10:19
                                         String[] datePart = part[0].Split('/'); // '2020/08/20' to {2020,08,20}
                                         //setMsgInBox($"\n{chekingData}\n");
                                         String finalDateWithFormat = datePart[2] + datePart[1] + datePart[0];
+                                        // New Add - 10-09-2026
+                                        //DateTime date = new DateTime(int.Parse(datePart[2]), int.Parse(datePart[1]), int.Parse(datePart[0]));
+                                        //string finalDateWithFormat = date.ToString("MM-dd-yyyy");
                                         String[] timePart = part[1].Split(':'); // '19:54:20' to {19,54,20}
                                         String finalTimeWithFormat = timePart[0] + timePart[1] + timePart[2];
+                                        //String finalTimeWithFormat = part[1];
 
+                                        //Console.WriteLine("Timewise-Process: " + workToTimePart + "," + workFromTimePart);
+                                        // else if ((workFromTime == String.Empty) && (workToTime == String.Empty))
+                                        //{
+                                        Console.WriteLine("Datewise-Process: " + finalDateWithFormat + "-" + finalTimeWithFormat);
                                         writer.WriteLine($"{machinAttendence.MachineNumber}:{machinAttendence.IndRegID.ToString().PadLeft(10, '0')}:{finalDateWithFormat}:{finalTimeWithFormat}:11"); // chnage in 16-11-2020
+                                        //writer.WriteLine($"{finalDateWithFormat} {finalTimeWithFormat} {machinAttendence.IndRegID.ToString()}");
+                                        recordCount++;
+                                        // }
                                         // setMsgInBox($"{machinAttendence.MachineNumber}:{machinAttendence.IndRegID.ToString().PadLeft(10, '0')}:{finalDateWithFormat}:{finalTimeWithFormat}:11");
                                         // last update - 17-11-2020
                                         /*foreach (UserInfo user in userList)
@@ -333,7 +895,7 @@ namespace ZktAttendence.Test
                                             }
                                         }*/
 
-                                        recordCount++;
+
                                     }
                                     else
                                     {
@@ -352,7 +914,7 @@ namespace ZktAttendence.Test
                     catch (Exception ex)
                     {
                         setMsgInBox(ex.Message);
-                        Console.WriteLine("Into-Process: "+ex.Message);
+                        Console.WriteLine("Into-Process: " + ex.Message);
                         setMsgInBox(ex.ToString());
                         setMsgInBox(GetLineNumber(ex).ToString());
                         return 1021;

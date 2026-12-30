@@ -54,6 +54,8 @@
             this.menuBar = new System.Windows.Forms.MenuStrip();
             this.fileHeadMenu = new System.Windows.Forms.ToolStripMenuItem();
             this.menuFileAddDevice = new System.Windows.Forms.ToolStripMenuItem();
+            this.txtFromTime = new System.Windows.Forms.TextBox();
+            this.txtToTime = new System.Windows.Forms.TextBox();
             btnClear = new System.Windows.Forms.Button();
             this.groupPan01.SuspendLayout();
             this.groupBox1.SuspendLayout();
@@ -86,7 +88,7 @@
             this.groupPan01.Controls.Add(this.txtDateForClear);
             this.groupPan01.Controls.Add(this.label2);
             this.groupPan01.Font = new System.Drawing.Font("Lucida Sans", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.groupPan01.Location = new System.Drawing.Point(346, 38);
+            this.groupPan01.Location = new System.Drawing.Point(409, 38);
             this.groupPan01.Name = "groupPan01";
             this.groupPan01.Size = new System.Drawing.Size(201, 167);
             this.groupPan01.TabIndex = 5;
@@ -139,7 +141,7 @@
             this.groupBox1.Font = new System.Drawing.Font("Lucida Sans", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.groupBox1.Location = new System.Drawing.Point(12, 38);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(328, 167);
+            this.groupBox1.Size = new System.Drawing.Size(397, 167);
             this.groupBox1.TabIndex = 12;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Data Download";
@@ -149,7 +151,7 @@
             this.groupBox3.Controls.Add(this.panel1);
             this.groupBox3.Controls.Add(this.txtDateOfRTA);
             this.groupBox3.Controls.Add(this.label1);
-            this.groupBox3.Location = new System.Drawing.Point(197, 27);
+            this.groupBox3.Location = new System.Drawing.Point(263, 27);
             this.groupBox3.Name = "groupBox3";
             this.groupBox3.Size = new System.Drawing.Size(124, 130);
             this.groupBox3.TabIndex = 16;
@@ -200,6 +202,8 @@
             // 
             // groupBox2
             // 
+            this.groupBox2.Controls.Add(this.txtToTime);
+            this.groupBox2.Controls.Add(this.txtFromTime);
             this.groupBox2.Controls.Add(this.panel2);
             this.groupBox2.Controls.Add(this.txtToDate);
             this.groupBox2.Controls.Add(this.lblToDate);
@@ -207,7 +211,7 @@
             this.groupBox2.Controls.Add(this.lblFromDate);
             this.groupBox2.Location = new System.Drawing.Point(8, 27);
             this.groupBox2.Name = "groupBox2";
-            this.groupBox2.Size = new System.Drawing.Size(173, 130);
+            this.groupBox2.Size = new System.Drawing.Size(255, 130);
             this.groupBox2.TabIndex = 15;
             this.groupBox2.TabStop = false;
             this.groupBox2.Text = "From ZKT";
@@ -218,7 +222,7 @@
             this.panel2.Controls.Add(this.dgnBtnProcess);
             this.panel2.Location = new System.Drawing.Point(13, 81);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(150, 43);
+            this.panel2.Size = new System.Drawing.Size(236, 43);
             this.panel2.TabIndex = 21;
             // 
             // dgnBtnProcess
@@ -226,9 +230,9 @@
             this.dgnBtnProcess.AccessibleName = "btnProcess";
             this.dgnBtnProcess.BackColor = System.Drawing.SystemColors.Control;
             this.dgnBtnProcess.Font = new System.Drawing.Font("Lucida Sans", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dgnBtnProcess.Location = new System.Drawing.Point(19, 5);
+            this.dgnBtnProcess.Location = new System.Drawing.Point(10, 5);
             this.dgnBtnProcess.Name = "dgnBtnProcess";
-            this.dgnBtnProcess.Size = new System.Drawing.Size(111, 33);
+            this.dgnBtnProcess.Size = new System.Drawing.Size(217, 33);
             this.dgnBtnProcess.TabIndex = 3;
             this.dgnBtnProcess.Text = "Process";
             this.dgnBtnProcess.UseVisualStyleBackColor = false;
@@ -236,10 +240,10 @@
             // 
             // txtToDate
             // 
-            this.txtToDate.AccessibleName = "";
+            this.txtToDate.AccessibleName = "txtToDate";
             this.txtToDate.Location = new System.Drawing.Point(75, 53);
             this.txtToDate.Name = "txtToDate";
-            this.txtToDate.Size = new System.Drawing.Size(88, 22);
+            this.txtToDate.Size = new System.Drawing.Size(107, 22);
             this.txtToDate.TabIndex = 18;
             this.txtToDate.MouseClick += new System.Windows.Forms.MouseEventHandler(this.txtToDate_MouseClick);
             this.txtToDate.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtToDate_KeyPress);
@@ -261,7 +265,7 @@
             this.txtFromDate.AccessibleName = "txtFromDate";
             this.txtFromDate.Location = new System.Drawing.Point(75, 25);
             this.txtFromDate.Name = "txtFromDate";
-            this.txtFromDate.Size = new System.Drawing.Size(88, 22);
+            this.txtFromDate.Size = new System.Drawing.Size(107, 22);
             this.txtFromDate.TabIndex = 17;
             this.txtFromDate.MouseClick += new System.Windows.Forms.MouseEventHandler(this.txtFromDate_MouseClick);
             this.txtFromDate.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtFromDate_KeyPress);
@@ -282,7 +286,7 @@
             this.txtShowMsg.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtShowMsg.Font = new System.Drawing.Font("Lucida Console", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtShowMsg.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.txtShowMsg.Location = new System.Drawing.Point(553, 38);
+            this.txtShowMsg.Location = new System.Drawing.Point(613, 38);
             this.txtShowMsg.Name = "txtShowMsg";
             this.txtShowMsg.ScrollBars = System.Windows.Forms.RichTextBoxScrollBars.ForcedVertical;
             this.txtShowMsg.Size = new System.Drawing.Size(354, 412);
@@ -298,7 +302,7 @@
             this.tablePan.Location = new System.Drawing.Point(12, 237);
             this.tablePan.Name = "tablePan";
             this.tablePan.Padding = new System.Windows.Forms.Padding(5, 10, 5, 10);
-            this.tablePan.Size = new System.Drawing.Size(535, 213);
+            this.tablePan.Size = new System.Drawing.Size(595, 213);
             this.tablePan.TabIndex = 17;
             this.tablePan.MouseEnter += new System.EventHandler(this.tablePan_MouseEnter);
             // 
@@ -310,7 +314,7 @@
             this.isDeselectAll.Font = new System.Drawing.Font("Lucida Sans", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.isDeselectAll.ForeColor = System.Drawing.Color.Firebrick;
             this.isDeselectAll.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.isDeselectAll.Location = new System.Drawing.Point(423, 211);
+            this.isDeselectAll.Location = new System.Drawing.Point(478, 211);
             this.isDeselectAll.Name = "isDeselectAll";
             this.isDeselectAll.Padding = new System.Windows.Forms.Padding(0, 0, 10, 0);
             this.isDeselectAll.Size = new System.Drawing.Size(124, 21);
@@ -343,7 +347,7 @@
             this.fileHeadMenu});
             this.menuBar.Location = new System.Drawing.Point(0, 0);
             this.menuBar.Name = "menuBar";
-            this.menuBar.Size = new System.Drawing.Size(911, 24);
+            this.menuBar.Size = new System.Drawing.Size(970, 24);
             this.menuBar.TabIndex = 20;
             this.menuBar.Text = "menuStrip1";
             // 
@@ -361,16 +365,32 @@
             // 
             this.menuFileAddDevice.AccessibleName = "menuFileAddDevice";
             this.menuFileAddDevice.Name = "menuFileAddDevice";
-            this.menuFileAddDevice.Size = new System.Drawing.Size(180, 22);
+            this.menuFileAddDevice.Size = new System.Drawing.Size(138, 22);
             this.menuFileAddDevice.Text = "&Add Device";
             this.menuFileAddDevice.Click += new System.EventHandler(this.menuFileAddDevice_Click);
+            // 
+            // txtFromTime
+            // 
+            this.txtFromTime.AccessibleName = "txtFromTime";
+            this.txtFromTime.Location = new System.Drawing.Point(188, 25);
+            this.txtFromTime.Name = "txtFromTime";
+            this.txtFromTime.Size = new System.Drawing.Size(61, 22);
+            this.txtFromTime.TabIndex = 22;
+            // 
+            // txtToTime
+            // 
+            this.txtToTime.AccessibleName = "txtToTime";
+            this.txtToTime.Location = new System.Drawing.Point(188, 53);
+            this.txtToTime.Name = "txtToTime";
+            this.txtToTime.Size = new System.Drawing.Size(61, 22);
+            this.txtToTime.TabIndex = 23;
             // 
             // WindowFrom
             // 
             this.AccessibleName = "deselectCheckBox";
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(911, 459);
+            this.ClientSize = new System.Drawing.Size(970, 459);
             this.Controls.Add(this.isSelectAll);
             this.Controls.Add(this.isDeselectAll);
             this.Controls.Add(this.tablePan);
@@ -425,5 +445,7 @@
         private System.Windows.Forms.MenuStrip menuBar;
         private System.Windows.Forms.ToolStripMenuItem fileHeadMenu;
         private System.Windows.Forms.ToolStripMenuItem menuFileAddDevice;
+        private System.Windows.Forms.TextBox txtToTime;
+        private System.Windows.Forms.TextBox txtFromTime;
     }
 }

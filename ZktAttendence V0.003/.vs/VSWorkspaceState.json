@@ -1,6 +1,10 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\Core",
+    "\\CoreService",
+    "\\RTA",
+    "\\Test"
   ],
   "PreviewInSolutionExplorer": false
 }

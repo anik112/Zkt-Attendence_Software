@@ -3,10 +3,12 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Drawing;
 using System.IO;
+using System.Security.AccessControl;
 using System.Windows.Forms;
 using zkemkeeper;
 using ZktAttendence.Core_Service;
 using ZktAttendence.Utilitis;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace ZktAttendence.Test
 {
@@ -18,6 +20,11 @@ namespace ZktAttendence.Test
         private String zktFilePath = String.Empty; // Declare for file location
         private String workToDate = String.Empty; // declare to date variable
         private String workFromDate = String.Empty; // decalre from date variable
+        private String workFromTime = String.Empty;
+        private String workToTime = String.Empty;
+        private int finalTime = 0;
+        private int fromTime = 0;
+        private int toTime = 0;
         private bool isClear = false;
         private List<MachineSelector> getMachineList = new List<MachineSelector>(); // call the array for store device info
         private List<MachineSelector> selectedMachineList = new List<MachineSelector>(); // call the array for store device info
@@ -46,17 +53,39 @@ namespace ZktAttendence.Test
             //&& (int.Parse(txtFromDate.Text.Substring(3, 2)) <= int.Parse(txtToDate.Text.Substring(3, 2)))
             )
             {
-                Console.WriteLine("In-String Format");
-                Console.WriteLine(txtFromDate.Text.Substring(3, 2));
-                setSelectedMachineList();
-                int errorStatus = processStart();
-                if (errorStatus == 1001)
+
+                if ((timeWise.Checked == true) &&
+                        (txtFromTime.Text != String.Empty) &&
+                        (txtToTime.Text != String.Empty))
                 {
-                    setMsgInBox("\nPlease set the date between 30 days.");
+
+                    Console.WriteLine("In-String Format");
+                    Console.WriteLine(txtFromDate.Text.Substring(3, 2));
+                    setSelectedMachineList();
+                    int errorStatus = processStart();
+                    if (errorStatus == 1001)
+                    {
+                        setMsgInBox("\nPlease set the time like HH24MISS or not empty.");
+                    }
+                    else if (errorStatus == 1021)
+                    {
+                        setMsgInBox("\nInternal error occurred when data registering in file.");
+                    }
                 }
-                else if (errorStatus == 1021)
+                else
                 {
-                    setMsgInBox("\nInternal error occurred when data registering in file.");
+                    Console.WriteLine("In-String Format");
+                    Console.WriteLine(txtFromDate.Text.Substring(3, 2));
+                    setSelectedMachineList();
+                    int errorStatus = processStart();
+                    if (errorStatus == 1001)
+                    {
+                        setMsgInBox("\nPlease set the date between 30 days.");
+                    }
+                    else if (errorStatus == 1021)
+                    {
+                        setMsgInBox("\nInternal error occurred when data registering in file.");
+                    }
                 }
             }
             else
@@ -183,6 +212,10 @@ namespace ZktAttendence.Test
 
             workFromDate = txtFromDate.Text;
             workToDate = txtToDate.Text;
+            workFromTime = txtFromTime.Text;
+            workToTime = txtToTime.Text;
+            Int32.TryParse(workFromTime, out fromTime);
+            Int32.TryParse(workToTime, out toTime);
 
             // get list of date which is in from - to date. Date range
             /* Last update 22-11-2020, 02-12-2020 */
@@ -295,7 +328,8 @@ namespace ZktAttendence.Test
                             {
                                 String chekingData = machinAttendence.DateTimeRecord;
 
-                                //Console.WriteLine("Not Clear From Reg. Data: "+chekingData);
+
+                                Console.WriteLine("Not Clear From Reg. Data: "+chekingData);
 
 
                                 bool isFalse = false;
@@ -311,8 +345,11 @@ namespace ZktAttendence.Test
                                         String finalDateWithFormat = datePart[2] + datePart[1] + datePart[0];
                                         String[] timePart = part[1].Split(':'); // '19:54:20' to {19,54,20}
                                         String finalTimeWithFormat = timePart[0] + timePart[1] + timePart[2];
+                                        Int32.TryParse(finalDateWithFormat + finalTimeWithFormat, out finalTime);
 
-                                        writer.WriteLine($"{machinAttendence.MachineNumber}:{machinAttendence.IndRegID.ToString().PadLeft(14, '0')}:{finalDateWithFormat}:{finalTimeWithFormat}:11"); // chnage in 16-11-2020
+                                        Console.WriteLine(">>> " + finalTime + " :>" + fromTime + " :>" + toTime);
+
+                                        writer.WriteLine($"{machinAttendence.MachineNumber}:{machinAttendence.IndRegID.ToString().PadLeft(10, '0')}:{finalDateWithFormat}:{finalTimeWithFormat}:11"); // chnage in 16-11-2020
                                         // setMsgInBox($"{machinAttendence.MachineNumber}:{machinAttendence.IndRegID.ToString().PadLeft(10, '0')}:{finalDateWithFormat}:{finalTimeWithFormat}:11");
                                         // last update - 17-11-2020
                                         /*foreach (UserInfo user in userList)
@@ -345,7 +382,7 @@ namespace ZktAttendence.Test
                     catch (Exception ex)
                     {
                         //setMsgInBox(ex.Message);
-                        //Console.WriteLine(ex.Message);
+                        Console.WriteLine(ex.Message);
                         setMsgInBox(ex.ToString());
                         setMsgInBox(GetLineNumber(ex).ToString());
                         return 1021;
@@ -540,5 +577,9 @@ namespace ZktAttendence.Test
             return ln;
         }
 
+        private void WindowFrom_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

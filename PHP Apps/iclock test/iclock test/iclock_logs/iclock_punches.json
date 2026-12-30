@@ -1,0 +1,5392 @@
+[
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-21 15:43:35",
+        "timestamp": "2026-11-21 15:43:35",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-11 18:27:32",
+        "timestamp": "2026-11-11 18:27:32",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-11 19:48:35",
+        "timestamp": "2026-11-11 19:48:35",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-11 20:34:49",
+        "timestamp": "2026-11-11 20:34:49",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "1",
+        "device_time": "2026-11-11 20:34:51",
+        "timestamp": "2026-11-11 20:34:51",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-11 20:34:53",
+        "timestamp": "2026-11-11 20:34:53",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-11 21:23:59",
+        "timestamp": "2026-11-11 21:23:59",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-11 21:28:58",
+        "timestamp": "2026-11-11 21:28:58",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-11 21:29:19",
+        "timestamp": "2026-11-11 21:29:19",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-12 09:41:16",
+        "timestamp": "2026-11-12 09:41:16",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-12 09:41:26",
+        "timestamp": "2026-11-12 09:41:26",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-11-12 10:30:02",
+        "timestamp": "2026-11-12 10:30:02",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-12 10:56:11",
+        "timestamp": "2026-11-12 10:56:11",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "1",
+        "device_time": "2026-11-12 10:56:20",
+        "timestamp": "2026-11-12 10:56:20",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-12 11:26:47",
+        "timestamp": "2026-11-12 11:26:47",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-11-12 11:42:21",
+        "timestamp": "2026-11-12 11:42:21",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-12 13:17:00",
+        "timestamp": "2026-11-12 13:17:00",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-12 15:24:48",
+        "timestamp": "2026-11-12 15:24:48",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-12 18:30:35",
+        "timestamp": "2026-11-12 18:30:35",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-12 18:55:49",
+        "timestamp": "2026-11-12 18:55:49",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-12 20:14:49",
+        "timestamp": "2026-11-12 20:14:49",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-12 20:28:08",
+        "timestamp": "2026-11-12 20:28:08",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-12 21:04:43",
+        "timestamp": "2026-11-12 21:04:43",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-12 21:04:56",
+        "timestamp": "2026-11-12 21:04:56",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-14 09:44:42",
+        "timestamp": "2026-11-14 09:44:42",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-14 10:24:24",
+        "timestamp": "2026-11-14 10:24:24",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-14 10:36:24",
+        "timestamp": "2026-11-14 10:36:24",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-14 10:48:59",
+        "timestamp": "2026-11-14 10:48:59",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-14 10:51:14",
+        "timestamp": "2026-11-14 10:51:14",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-14 10:51:15",
+        "timestamp": "2026-11-14 10:51:15",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-11-14 11:09:36",
+        "timestamp": "2026-11-14 11:09:36",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-14 11:17:33",
+        "timestamp": "2026-11-14 11:17:33",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-11-14 11:18:10",
+        "timestamp": "2026-11-14 11:18:10",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-14 11:31:30",
+        "timestamp": "2026-11-14 11:31:30",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "1",
+        "device_time": "2026-11-14 16:45:07",
+        "timestamp": "2026-11-14 16:45:07",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-14 20:20:17",
+        "timestamp": "2026-11-14 20:20:17",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-14 21:23:59",
+        "timestamp": "2026-11-14 21:23:59",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-14 21:24:28",
+        "timestamp": "2026-11-14 21:24:28",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-14 21:45:39",
+        "timestamp": "2026-11-14 21:45:39",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-14 21:46:48",
+        "timestamp": "2026-11-14 21:46:48",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-14 22:44:34",
+        "timestamp": "2026-11-14 22:44:34",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-14 23:13:43",
+        "timestamp": "2026-11-14 23:13:43",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-14 23:13:48",
+        "timestamp": "2026-11-14 23:13:48",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-15 08:09:47",
+        "timestamp": "2026-11-15 08:09:47",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-15 09:25:07",
+        "timestamp": "2026-11-15 09:25:07",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-15 09:58:44",
+        "timestamp": "2026-11-15 09:58:44",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-15 09:58:51",
+        "timestamp": "2026-11-15 09:58:51",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-15 10:42:06",
+        "timestamp": "2026-11-15 10:42:06",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-15 10:45:11",
+        "timestamp": "2026-11-15 10:45:11",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-15 11:17:13",
+        "timestamp": "2026-11-15 11:17:13",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-15 11:34:30",
+        "timestamp": "2026-11-15 11:34:30",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-15 12:05:08",
+        "timestamp": "2026-11-15 12:05:08",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "1",
+        "device_time": "2026-11-15 16:19:55",
+        "timestamp": "2026-11-15 16:19:55",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-15 19:04:30",
+        "timestamp": "2026-11-15 19:04:30",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "1",
+        "device_time": "2026-11-15 19:14:37",
+        "timestamp": "2026-11-15 19:14:37",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-15 19:44:26",
+        "timestamp": "2026-11-15 19:44:26",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-15 20:18:31",
+        "timestamp": "2026-11-15 20:18:31",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-15 20:18:40",
+        "timestamp": "2026-11-15 20:18:40",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-15 23:05:01",
+        "timestamp": "2026-11-15 23:05:01",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-16 08:38:22",
+        "timestamp": "2026-11-16 08:38:22",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-16 10:01:06",
+        "timestamp": "2026-11-16 10:01:06",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-16 10:01:08",
+        "timestamp": "2026-11-16 10:01:08",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-16 10:14:27",
+        "timestamp": "2026-11-16 10:14:27",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-11-16 10:32:53",
+        "timestamp": "2026-11-16 10:32:53",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-16 10:33:49",
+        "timestamp": "2026-11-16 10:33:49",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-16 10:33:52",
+        "timestamp": "2026-11-16 10:33:52",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-16 10:36:50",
+        "timestamp": "2026-11-16 10:36:50",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-11-16 10:42:45",
+        "timestamp": "2026-11-16 10:42:45",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-16 11:21:42",
+        "timestamp": "2026-11-16 11:21:42",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-16 18:53:43",
+        "timestamp": "2026-11-16 18:53:43",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "1",
+        "device_time": "2026-11-16 18:53:45",
+        "timestamp": "2026-11-16 18:53:45",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-16 18:53:47",
+        "timestamp": "2026-11-16 18:53:47",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-16 20:16:58",
+        "timestamp": "2026-11-16 20:16:58",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-16 20:16:59",
+        "timestamp": "2026-11-16 20:16:59",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-16 21:11:35",
+        "timestamp": "2026-11-16 21:11:35",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-16 21:18:56",
+        "timestamp": "2026-11-16 21:18:56",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-17 09:43:14",
+        "timestamp": "2026-11-17 09:43:14",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-17 09:43:48",
+        "timestamp": "2026-11-17 09:43:48",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-17 09:47:10",
+        "timestamp": "2026-11-17 09:47:10",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-17 10:17:08",
+        "timestamp": "2026-11-17 10:17:08",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-17 10:25:13",
+        "timestamp": "2026-11-17 10:25:13",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-17 10:36:23",
+        "timestamp": "2026-11-17 10:36:23",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-17 11:16:20",
+        "timestamp": "2026-11-17 11:16:20",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-17 11:22:05",
+        "timestamp": "2026-11-17 11:22:05",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-17 13:53:57",
+        "timestamp": "2026-11-17 13:53:57",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-17 16:43:32",
+        "timestamp": "2026-11-17 16:43:32",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-17 19:30:45",
+        "timestamp": "2026-11-17 19:30:45",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-17 20:59:26",
+        "timestamp": "2026-11-17 20:59:26",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-17 21:13:09",
+        "timestamp": "2026-11-17 21:13:09",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-17 21:13:17",
+        "timestamp": "2026-11-17 21:13:17",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-17 21:56:22",
+        "timestamp": "2026-11-17 21:56:22",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-17 21:57:00",
+        "timestamp": "2026-11-17 21:57:00",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-18 08:12:00",
+        "timestamp": "2026-11-18 08:12:00",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-18 10:07:11",
+        "timestamp": "2026-11-18 10:07:11",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-11-18 10:35:48",
+        "timestamp": "2026-11-18 10:35:48",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-11-18 10:37:52",
+        "timestamp": "2026-11-18 10:37:52",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-18 10:40:38",
+        "timestamp": "2026-11-18 10:40:38",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-18 10:41:11",
+        "timestamp": "2026-11-18 10:41:11",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-18 10:48:31",
+        "timestamp": "2026-11-18 10:48:31",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-18 11:06:15",
+        "timestamp": "2026-11-18 11:06:15",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-18 12:00:36",
+        "timestamp": "2026-11-18 12:00:36",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "11",
+        "device_time": "2026-11-18 18:01:00",
+        "timestamp": "2026-11-18 18:01:00",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-18 20:21:32",
+        "timestamp": "2026-11-18 20:21:32",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-18 20:38:51",
+        "timestamp": "2026-11-18 20:38:51",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-18 20:39:07",
+        "timestamp": "2026-11-18 20:39:07",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-18 22:48:24",
+        "timestamp": "2026-11-18 22:48:24",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-19 08:26:08",
+        "timestamp": "2026-11-19 08:26:08",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-19 10:04:25",
+        "timestamp": "2026-11-19 10:04:25",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-19 10:17:39",
+        "timestamp": "2026-11-19 10:17:39",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-19 10:17:40",
+        "timestamp": "2026-11-19 10:17:40",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-19 10:20:33",
+        "timestamp": "2026-11-19 10:20:33",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-19 10:33:38",
+        "timestamp": "2026-11-19 10:33:38",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-19 10:47:22",
+        "timestamp": "2026-11-19 10:47:22",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-11-19 10:49:53",
+        "timestamp": "2026-11-19 10:49:53",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-19 10:53:43",
+        "timestamp": "2026-11-19 10:53:43",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-19 13:15:13",
+        "timestamp": "2026-11-19 13:15:13",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-19 13:15:19",
+        "timestamp": "2026-11-19 13:15:19",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-19 13:15:20",
+        "timestamp": "2026-11-19 13:15:20",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-19 13:33:09",
+        "timestamp": "2026-11-19 13:33:09",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-19 19:33:04",
+        "timestamp": "2026-11-19 19:33:04",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-19 19:44:43",
+        "timestamp": "2026-11-19 19:44:43",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-19 21:09:33",
+        "timestamp": "2026-11-19 21:09:33",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-19 21:59:51",
+        "timestamp": "2026-11-19 21:59:51",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-19 23:37:28",
+        "timestamp": "2026-11-19 23:37:28",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-21 09:48:25",
+        "timestamp": "2026-11-21 09:48:25",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-21 09:48:27",
+        "timestamp": "2026-11-21 09:48:27",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-21 09:50:26",
+        "timestamp": "2026-11-21 09:50:26",
+        "status": "3",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-21 10:17:24",
+        "timestamp": "2026-11-21 10:17:24",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-11-21 10:28:06",
+        "timestamp": "2026-11-21 10:28:06",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-21 11:00:26",
+        "timestamp": "2026-11-21 11:00:26",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-21 11:26:10",
+        "timestamp": "2026-11-21 11:26:10",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:55"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "1",
+        "device_time": "2026-11-21 15:45:21",
+        "timestamp": "2026-11-21 15:45:21",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:56"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-21 19:21:51",
+        "timestamp": "2026-11-21 19:21:51",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:56"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-21 20:07:48",
+        "timestamp": "2026-11-21 20:07:48",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:56"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-21 20:08:07",
+        "timestamp": "2026-11-21 20:08:07",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:56"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-21 21:24:55",
+        "timestamp": "2026-11-21 21:24:55",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:56"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-21 21:30:28",
+        "timestamp": "2026-11-21 21:30:28",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:56"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-21 21:35:36",
+        "timestamp": "2026-11-21 21:35:36",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:56"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-21 21:35:38",
+        "timestamp": "2026-11-21 21:35:38",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:56"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-22 08:01:47",
+        "timestamp": "2026-11-22 08:01:47",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:56"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-22 08:45:37",
+        "timestamp": "2026-11-22 08:45:37",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:56"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-22 10:01:39",
+        "timestamp": "2026-11-22 10:01:39",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:56"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-22 10:13:49",
+        "timestamp": "2026-11-22 10:13:49",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:56"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-22 10:17:07",
+        "timestamp": "2026-11-22 10:17:07",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:56"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-22 10:17:09",
+        "timestamp": "2026-11-22 10:17:09",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:56"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-22 10:49:47",
+        "timestamp": "2026-11-22 10:49:47",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:56"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-22 10:50:15",
+        "timestamp": "2026-11-22 10:50:15",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:19:56"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-22 10:51:39",
+        "timestamp": "2026-11-22 10:51:39",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-22 11:37:16",
+        "timestamp": "2026-11-22 11:37:16",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-11-22 15:49:16",
+        "timestamp": "2026-11-22 15:49:16",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-22 20:02:43",
+        "timestamp": "2026-11-22 20:02:43",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-22 20:20:26",
+        "timestamp": "2026-11-22 20:20:26",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-22 20:20:49",
+        "timestamp": "2026-11-22 20:20:49",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-22 20:21:24",
+        "timestamp": "2026-11-22 20:21:24",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-23 08:36:08",
+        "timestamp": "2026-11-23 08:36:08",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-23 09:56:49",
+        "timestamp": "2026-11-23 09:56:49",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-23 09:57:14",
+        "timestamp": "2026-11-23 09:57:14",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-23 09:57:27",
+        "timestamp": "2026-11-23 09:57:27",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-23 10:03:05",
+        "timestamp": "2026-11-23 10:03:05",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-11-23 10:30:09",
+        "timestamp": "2026-11-23 10:30:09",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-11-23 10:36:37",
+        "timestamp": "2026-11-23 10:36:37",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-23 10:45:26",
+        "timestamp": "2026-11-23 10:45:26",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-23 11:06:25",
+        "timestamp": "2026-11-23 11:06:25",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-23 13:14:09",
+        "timestamp": "2026-11-23 13:14:09",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-23 14:42:04",
+        "timestamp": "2026-11-23 14:42:04",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-11-23 19:08:27",
+        "timestamp": "2026-11-23 19:08:27",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-23 19:14:07",
+        "timestamp": "2026-11-23 19:14:07",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-23 20:19:15",
+        "timestamp": "2026-11-23 20:19:15",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-23 20:24:09",
+        "timestamp": "2026-11-23 20:24:09",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-23 21:22:42",
+        "timestamp": "2026-11-23 21:22:42",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-23 21:27:10",
+        "timestamp": "2026-11-23 21:27:10",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-23 21:27:20",
+        "timestamp": "2026-11-23 21:27:20",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-24 09:50:35",
+        "timestamp": "2026-11-24 09:50:35",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-24 09:58:08",
+        "timestamp": "2026-11-24 09:58:08",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-24 10:09:35",
+        "timestamp": "2026-11-24 10:09:35",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-24 10:13:18",
+        "timestamp": "2026-11-24 10:13:18",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-24 10:38:41",
+        "timestamp": "2026-11-24 10:38:41",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-24 10:56:16",
+        "timestamp": "2026-11-24 10:56:16",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "1",
+        "device_time": "2026-11-24 12:56:48",
+        "timestamp": "2026-11-24 12:56:48",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "11",
+        "device_time": "2026-11-24 19:00:25",
+        "timestamp": "2026-11-24 19:00:25",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-24 19:17:22",
+        "timestamp": "2026-11-24 19:17:22",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-24 20:20:45",
+        "timestamp": "2026-11-24 20:20:45",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-25 10:03:32",
+        "timestamp": "2026-11-25 10:03:32",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-25 10:03:36",
+        "timestamp": "2026-11-25 10:03:36",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-11-25 10:31:20",
+        "timestamp": "2026-11-25 10:31:20",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-11-25 10:43:39",
+        "timestamp": "2026-11-25 10:43:39",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-25 10:45:39",
+        "timestamp": "2026-11-25 10:45:39",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-25 11:05:55",
+        "timestamp": "2026-11-25 11:05:55",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-11-25 11:13:20",
+        "timestamp": "2026-11-25 11:13:20",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-25 18:21:15",
+        "timestamp": "2026-11-25 18:21:15",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "1",
+        "device_time": "2026-11-25 18:39:46",
+        "timestamp": "2026-11-25 18:39:46",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-11-25 19:10:10",
+        "timestamp": "2026-11-25 19:10:10",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-25 20:19:45",
+        "timestamp": "2026-11-25 20:19:45",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-25 20:19:55",
+        "timestamp": "2026-11-25 20:19:55",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-25 20:20:04",
+        "timestamp": "2026-11-25 20:20:04",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-25 21:26:12",
+        "timestamp": "2026-11-25 21:26:12",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-25 21:50:50",
+        "timestamp": "2026-11-25 21:50:50",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-26 10:00:07",
+        "timestamp": "2026-11-26 10:00:07",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-26 10:00:35",
+        "timestamp": "2026-11-26 10:00:35",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-26 10:10:25",
+        "timestamp": "2026-11-26 10:10:25",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-26 10:37:08",
+        "timestamp": "2026-11-26 10:37:08",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-26 11:01:19",
+        "timestamp": "2026-11-26 11:01:19",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-26 11:10:59",
+        "timestamp": "2026-11-26 11:10:59",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-11-26 12:36:50",
+        "timestamp": "2026-11-26 12:36:50",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-11-26 12:48:58",
+        "timestamp": "2026-11-26 12:48:58",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-26 17:12:03",
+        "timestamp": "2026-11-26 17:12:03",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-26 19:00:33",
+        "timestamp": "2026-11-26 19:00:33",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-26 19:00:35",
+        "timestamp": "2026-11-26 19:00:35",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-11-26 19:49:41",
+        "timestamp": "2026-11-26 19:49:41",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-26 19:57:43",
+        "timestamp": "2026-11-26 19:57:43",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-26 19:59:10",
+        "timestamp": "2026-11-26 19:59:10",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-26 20:26:56",
+        "timestamp": "2026-11-26 20:26:56",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-26 20:27:03",
+        "timestamp": "2026-11-26 20:27:03",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-26 20:27:05",
+        "timestamp": "2026-11-26 20:27:05",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-26 20:27:06",
+        "timestamp": "2026-11-26 20:27:06",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-28 09:48:48",
+        "timestamp": "2026-11-28 09:48:48",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-28 10:04:55",
+        "timestamp": "2026-11-28 10:04:55",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-28 10:05:49",
+        "timestamp": "2026-11-28 10:05:49",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-28 10:34:57",
+        "timestamp": "2026-11-28 10:34:57",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:02"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-28 10:48:58",
+        "timestamp": "2026-11-28 10:48:58",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-28 10:58:04",
+        "timestamp": "2026-11-28 10:58:04",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-28 10:58:12",
+        "timestamp": "2026-11-28 10:58:12",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-28 11:02:45",
+        "timestamp": "2026-11-28 11:02:45",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-28 11:03:33",
+        "timestamp": "2026-11-28 11:03:33",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-28 11:05:05",
+        "timestamp": "2026-11-28 11:05:05",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-28 11:09:19",
+        "timestamp": "2026-11-28 11:09:19",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-11-28 11:10:48",
+        "timestamp": "2026-11-28 11:10:48",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-11-28 12:22:30",
+        "timestamp": "2026-11-28 12:22:30",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "1",
+        "device_time": "2026-11-28 12:23:41",
+        "timestamp": "2026-11-28 12:23:41",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-28 14:15:15",
+        "timestamp": "2026-11-28 14:15:15",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-11-28 18:01:48",
+        "timestamp": "2026-11-28 18:01:48",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-28 18:29:40",
+        "timestamp": "2026-11-28 18:29:40",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-28 19:02:14",
+        "timestamp": "2026-11-28 19:02:14",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-28 19:26:38",
+        "timestamp": "2026-11-28 19:26:38",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-28 19:51:37",
+        "timestamp": "2026-11-28 19:51:37",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-28 20:49:47",
+        "timestamp": "2026-11-28 20:49:47",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-28 20:50:35",
+        "timestamp": "2026-11-28 20:50:35",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-28 21:38:37",
+        "timestamp": "2026-11-28 21:38:37",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-29 09:58:24",
+        "timestamp": "2026-11-29 09:58:24",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-29 10:19:41",
+        "timestamp": "2026-11-29 10:19:41",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-29 10:38:52",
+        "timestamp": "2026-11-29 10:38:52",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-11-29 10:42:35",
+        "timestamp": "2026-11-29 10:42:35",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-29 11:10:57",
+        "timestamp": "2026-11-29 11:10:57",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-29 11:24:03",
+        "timestamp": "2026-11-29 11:24:03",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-29 12:07:19",
+        "timestamp": "2026-11-29 12:07:19",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-11-29 12:15:08",
+        "timestamp": "2026-11-29 12:15:08",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-11-29 14:17:53",
+        "timestamp": "2026-11-29 14:17:53",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-29 18:14:23",
+        "timestamp": "2026-11-29 18:14:23",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-11-29 18:18:47",
+        "timestamp": "2026-11-29 18:18:47",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-29 19:17:27",
+        "timestamp": "2026-11-29 19:17:27",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-29 21:30:23",
+        "timestamp": "2026-11-29 21:30:23",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-29 21:37:38",
+        "timestamp": "2026-11-29 21:37:38",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-29 21:38:46",
+        "timestamp": "2026-11-29 21:38:46",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-30 09:43:43",
+        "timestamp": "2026-11-30 09:43:43",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-30 10:00:15",
+        "timestamp": "2026-11-30 10:00:15",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-11-30 10:21:45",
+        "timestamp": "2026-11-30 10:21:45",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-30 10:33:38",
+        "timestamp": "2026-11-30 10:33:38",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-30 10:49:06",
+        "timestamp": "2026-11-30 10:49:06",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-30 11:22:23",
+        "timestamp": "2026-11-30 11:22:23",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-30 11:22:25",
+        "timestamp": "2026-11-30 11:22:25",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-11-30 11:33:27",
+        "timestamp": "2026-11-30 11:33:27",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-11-30 12:15:21",
+        "timestamp": "2026-11-30 12:15:21",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-30 15:04:50",
+        "timestamp": "2026-11-30 15:04:50",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "1",
+        "device_time": "2026-11-30 16:16:21",
+        "timestamp": "2026-11-30 16:16:21",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-11-30 18:10:36",
+        "timestamp": "2026-11-30 18:10:36",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-11-30 19:54:12",
+        "timestamp": "2026-11-30 19:54:12",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-11-30 19:55:02",
+        "timestamp": "2026-11-30 19:55:02",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-11-30 19:58:06",
+        "timestamp": "2026-11-30 19:58:06",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-30 19:59:25",
+        "timestamp": "2026-11-30 19:59:25",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-11-30 19:59:27",
+        "timestamp": "2026-11-30 19:59:27",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-11-30 19:59:38",
+        "timestamp": "2026-11-30 19:59:38",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-30 19:59:41",
+        "timestamp": "2026-11-30 19:59:41",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-11-30 19:59:43",
+        "timestamp": "2026-11-30 19:59:43",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-30 20:02:55",
+        "timestamp": "2026-11-30 20:02:55",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-11-30 20:03:00",
+        "timestamp": "2026-11-30 20:03:00",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-30 21:18:01",
+        "timestamp": "2026-11-30 21:18:01",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-11-30 21:19:16",
+        "timestamp": "2026-11-30 21:19:16",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-12-01 09:24:09",
+        "timestamp": "2026-12-01 09:24:09",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-01 09:54:04",
+        "timestamp": "2026-12-01 09:54:04",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-01 09:57:09",
+        "timestamp": "2026-12-01 09:57:09",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-01 10:09:39",
+        "timestamp": "2026-12-01 10:09:39",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-12-01 11:12:58",
+        "timestamp": "2026-12-01 11:12:58",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-01 11:35:39",
+        "timestamp": "2026-12-01 11:35:39",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-01 11:50:35",
+        "timestamp": "2026-12-01 11:50:35",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-12-01 12:33:24",
+        "timestamp": "2026-12-01 12:33:24",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "1",
+        "device_time": "2026-12-01 13:43:37",
+        "timestamp": "2026-12-01 13:43:37",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-01 14:03:04",
+        "timestamp": "2026-12-01 14:03:04",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-01 16:20:45",
+        "timestamp": "2026-12-01 16:20:45",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-12-01 17:25:42",
+        "timestamp": "2026-12-01 17:25:42",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-12-01 20:16:23",
+        "timestamp": "2026-12-01 20:16:23",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-01 20:55:55",
+        "timestamp": "2026-12-01 20:55:55",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-01 20:55:57",
+        "timestamp": "2026-12-01 20:55:57",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-01 20:55:59",
+        "timestamp": "2026-12-01 20:55:59",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-01 20:56:01",
+        "timestamp": "2026-12-01 20:56:01",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-01 20:56:02",
+        "timestamp": "2026-12-01 20:56:02",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-01 20:56:04",
+        "timestamp": "2026-12-01 20:56:04",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-01 20:56:06",
+        "timestamp": "2026-12-01 20:56:06",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-01 20:56:09",
+        "timestamp": "2026-12-01 20:56:09",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-01 20:56:10",
+        "timestamp": "2026-12-01 20:56:10",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-01 20:56:12",
+        "timestamp": "2026-12-01 20:56:12",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-01 20:56:18",
+        "timestamp": "2026-12-01 20:56:18",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-01 20:56:24",
+        "timestamp": "2026-12-01 20:56:24",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-01 20:56:25",
+        "timestamp": "2026-12-01 20:56:25",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-01 20:56:27",
+        "timestamp": "2026-12-01 20:56:27",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-01 20:58:21",
+        "timestamp": "2026-12-01 20:58:21",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-02 10:03:59",
+        "timestamp": "2026-12-02 10:03:59",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-02 10:14:00",
+        "timestamp": "2026-12-02 10:14:00",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-12-02 10:15:30",
+        "timestamp": "2026-12-02 10:15:30",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-12-02 10:15:31",
+        "timestamp": "2026-12-02 10:15:31",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-12-02 10:32:06",
+        "timestamp": "2026-12-02 10:32:06",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-12-02 10:41:24",
+        "timestamp": "2026-12-02 10:41:24",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-12-02 10:47:24",
+        "timestamp": "2026-12-02 10:47:24",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-12-02 11:03:32",
+        "timestamp": "2026-12-02 11:03:32",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-02 11:13:02",
+        "timestamp": "2026-12-02 11:13:02",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-12-02 11:32:17",
+        "timestamp": "2026-12-02 11:32:17",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-12-02 12:45:12",
+        "timestamp": "2026-12-02 12:45:12",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-02 13:04:08",
+        "timestamp": "2026-12-02 13:04:08",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "1",
+        "device_time": "2026-12-02 14:23:37",
+        "timestamp": "2026-12-02 14:23:37",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-02 15:25:17",
+        "timestamp": "2026-12-02 15:25:17",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-12-02 15:25:19",
+        "timestamp": "2026-12-02 15:25:19",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-02 18:14:05",
+        "timestamp": "2026-12-02 18:14:05",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-12-02 18:53:50",
+        "timestamp": "2026-12-02 18:53:50",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-12-02 18:54:56",
+        "timestamp": "2026-12-02 18:54:56",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-12-02 19:47:06",
+        "timestamp": "2026-12-02 19:47:06",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-02 20:55:15",
+        "timestamp": "2026-12-02 20:55:15",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-02 20:55:55",
+        "timestamp": "2026-12-02 20:55:55",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-02 21:15:21",
+        "timestamp": "2026-12-02 21:15:21",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-02 21:15:23",
+        "timestamp": "2026-12-02 21:15:23",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-03 09:38:01",
+        "timestamp": "2026-12-03 09:38:01",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-03 10:03:56",
+        "timestamp": "2026-12-03 10:03:56",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-03 10:04:00",
+        "timestamp": "2026-12-03 10:04:00",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-12-03 10:28:34",
+        "timestamp": "2026-12-03 10:28:34",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-12-03 10:57:50",
+        "timestamp": "2026-12-03 10:57:50",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-12-03 12:00:56",
+        "timestamp": "2026-12-03 12:00:56",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-03 12:20:00",
+        "timestamp": "2026-12-03 12:20:00",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-12-03 18:58:57",
+        "timestamp": "2026-12-03 18:58:57",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-12-03 19:01:37",
+        "timestamp": "2026-12-03 19:01:37",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-12-03 19:09:51",
+        "timestamp": "2026-12-03 19:09:51",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-03 19:35:21",
+        "timestamp": "2026-12-03 19:35:21",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "1",
+        "device_time": "2026-12-03 19:48:04",
+        "timestamp": "2026-12-03 19:48:04",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-12-03 19:49:37",
+        "timestamp": "2026-12-03 19:49:37",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-03 20:28:01",
+        "timestamp": "2026-12-03 20:28:01",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-03 21:25:14",
+        "timestamp": "2026-12-03 21:25:14",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-03 21:25:45",
+        "timestamp": "2026-12-03 21:25:45",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-05 09:45:01",
+        "timestamp": "2026-12-05 09:45:01",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-05 09:45:09",
+        "timestamp": "2026-12-05 09:45:09",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-12-05 09:58:58",
+        "timestamp": "2026-12-05 09:58:58",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:09"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-12-05 10:43:54",
+        "timestamp": "2026-12-05 10:43:54",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:14"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-12-05 10:44:06",
+        "timestamp": "2026-12-05 10:44:06",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:14"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-05 11:11:51",
+        "timestamp": "2026-12-05 11:11:51",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:14"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "101",
+        "device_time": "2026-12-05 11:44:26",
+        "timestamp": "2026-12-05 11:44:26",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:14"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-05 11:52:09",
+        "timestamp": "2026-12-05 11:52:09",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:14"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-05 11:56:36",
+        "timestamp": "2026-12-05 11:56:36",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:14"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "1",
+        "device_time": "2026-12-05 13:01:55",
+        "timestamp": "2026-12-05 13:01:55",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:14"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-12-05 13:47:00",
+        "timestamp": "2026-12-05 13:47:00",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:14"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-05 14:43:17",
+        "timestamp": "2026-12-05 14:43:17",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:14"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-12-05 15:01:02",
+        "timestamp": "2026-12-05 15:01:02",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:14"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-12-05 15:01:06",
+        "timestamp": "2026-12-05 15:01:06",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:14"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-05 18:59:05",
+        "timestamp": "2026-12-05 18:59:05",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-05 19:11:19",
+        "timestamp": "2026-12-05 19:11:19",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-12-05 19:27:17",
+        "timestamp": "2026-12-05 19:27:17",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-12-05 19:27:18",
+        "timestamp": "2026-12-05 19:27:18",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "101",
+        "device_time": "2026-12-05 19:27:37",
+        "timestamp": "2026-12-05 19:27:37",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-12-05 19:42:14",
+        "timestamp": "2026-12-05 19:42:14",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-12-05 19:49:48",
+        "timestamp": "2026-12-05 19:49:48",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-05 20:06:51",
+        "timestamp": "2026-12-05 20:06:51",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-05 20:07:01",
+        "timestamp": "2026-12-05 20:07:01",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-05 20:07:05",
+        "timestamp": "2026-12-05 20:07:05",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-05 20:07:08",
+        "timestamp": "2026-12-05 20:07:08",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-05 20:07:10",
+        "timestamp": "2026-12-05 20:07:10",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-05 20:07:14",
+        "timestamp": "2026-12-05 20:07:14",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-05 20:07:17",
+        "timestamp": "2026-12-05 20:07:17",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-05 20:07:18",
+        "timestamp": "2026-12-05 20:07:18",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-05 20:07:24",
+        "timestamp": "2026-12-05 20:07:24",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-05 20:07:27",
+        "timestamp": "2026-12-05 20:07:27",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-05 20:07:35",
+        "timestamp": "2026-12-05 20:07:35",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-05 20:07:38",
+        "timestamp": "2026-12-05 20:07:38",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-05 20:07:39",
+        "timestamp": "2026-12-05 20:07:39",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-05 20:07:41",
+        "timestamp": "2026-12-05 20:07:41",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-05 20:08:17",
+        "timestamp": "2026-12-05 20:08:17",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-05 20:09:54",
+        "timestamp": "2026-12-05 20:09:54",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-06 01:04:36",
+        "timestamp": "2026-12-06 01:04:36",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-06 01:04:37",
+        "timestamp": "2026-12-06 01:04:37",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-06 09:51:12",
+        "timestamp": "2026-12-06 09:51:12",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-06 09:52:00",
+        "timestamp": "2026-12-06 09:52:00",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-06 10:00:44",
+        "timestamp": "2026-12-06 10:00:44",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-12-06 10:21:27",
+        "timestamp": "2026-12-06 10:21:27",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-12-06 10:29:58",
+        "timestamp": "2026-12-06 10:29:58",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-06 11:38:52",
+        "timestamp": "2026-12-06 11:38:52",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-06 11:38:53",
+        "timestamp": "2026-12-06 11:38:53",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-12-06 12:11:15",
+        "timestamp": "2026-12-06 12:11:15",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "101",
+        "device_time": "2026-12-06 12:15:19",
+        "timestamp": "2026-12-06 12:15:19",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-12-06 13:10:25",
+        "timestamp": "2026-12-06 13:10:25",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "1",
+        "device_time": "2026-12-06 15:54:53",
+        "timestamp": "2026-12-06 15:54:53",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "101",
+        "device_time": "2026-12-06 17:43:20",
+        "timestamp": "2026-12-06 17:43:20",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-12-06 18:30:00",
+        "timestamp": "2026-12-06 18:30:00",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-12-06 19:21:44",
+        "timestamp": "2026-12-06 19:21:44",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-12-06 20:14:41",
+        "timestamp": "2026-12-06 20:14:41",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-12-06 20:27:29",
+        "timestamp": "2026-12-06 20:27:29",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-06 20:55:58",
+        "timestamp": "2026-12-06 20:55:58",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-06 21:17:51",
+        "timestamp": "2026-12-06 21:17:51",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-06 21:19:18",
+        "timestamp": "2026-12-06 21:19:18",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-06 21:20:50",
+        "timestamp": "2026-12-06 21:20:50",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-06 21:20:59",
+        "timestamp": "2026-12-06 21:20:59",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-07 01:22:52",
+        "timestamp": "2026-12-07 01:22:52",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-07 01:30:29",
+        "timestamp": "2026-12-07 01:30:29",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-07 09:50:37",
+        "timestamp": "2026-12-07 09:50:37",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-07 10:02:37",
+        "timestamp": "2026-12-07 10:02:37",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-12-07 10:25:11",
+        "timestamp": "2026-12-07 10:25:11",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-07 11:07:58",
+        "timestamp": "2026-12-07 11:07:58",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-12-07 12:37:40",
+        "timestamp": "2026-12-07 12:37:40",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-07 12:58:02",
+        "timestamp": "2026-12-07 12:58:02",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "101",
+        "device_time": "2026-12-07 13:14:24",
+        "timestamp": "2026-12-07 13:14:24",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "1",
+        "device_time": "2026-12-07 13:39:37",
+        "timestamp": "2026-12-07 13:39:37",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-12-07 18:35:41",
+        "timestamp": "2026-12-07 18:35:41",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-07 20:05:34",
+        "timestamp": "2026-12-07 20:05:34",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-07 20:05:36",
+        "timestamp": "2026-12-07 20:05:36",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-07 20:06:37",
+        "timestamp": "2026-12-07 20:06:37",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-07 20:07:39",
+        "timestamp": "2026-12-07 20:07:39",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-07 20:10:34",
+        "timestamp": "2026-12-07 20:10:34",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-12-07 20:11:51",
+        "timestamp": "2026-12-07 20:11:51",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-07 22:28:55",
+        "timestamp": "2026-12-07 22:28:55",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-08 10:07:04",
+        "timestamp": "2026-12-08 10:07:04",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-08 10:07:22",
+        "timestamp": "2026-12-08 10:07:22",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-12-08 10:39:53",
+        "timestamp": "2026-12-08 10:39:53",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-12-08 10:49:27",
+        "timestamp": "2026-12-08 10:49:27",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "101",
+        "device_time": "2026-12-08 12:17:53",
+        "timestamp": "2026-12-08 12:17:53",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-12-08 12:48:10",
+        "timestamp": "2026-12-08 12:48:10",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-08 12:52:37",
+        "timestamp": "2026-12-08 12:52:37",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-12-08 16:16:33",
+        "timestamp": "2026-12-08 16:16:33",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "101",
+        "device_time": "2026-12-08 19:35:12",
+        "timestamp": "2026-12-08 19:35:12",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-12-08 19:38:27",
+        "timestamp": "2026-12-08 19:38:27",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-12-08 19:38:31",
+        "timestamp": "2026-12-08 19:38:31",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-12-08 20:00:48",
+        "timestamp": "2026-12-08 20:00:48",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-08 20:31:34",
+        "timestamp": "2026-12-08 20:31:34",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-08 20:31:35",
+        "timestamp": "2026-12-08 20:31:35",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-08 20:32:10",
+        "timestamp": "2026-12-08 20:32:10",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-08 20:32:19",
+        "timestamp": "2026-12-08 20:32:19",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-08 20:32:21",
+        "timestamp": "2026-12-08 20:32:21",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-08 20:32:25",
+        "timestamp": "2026-12-08 20:32:25",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-12-09 10:01:30",
+        "timestamp": "2026-12-09 10:01:30",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-09 10:01:36",
+        "timestamp": "2026-12-09 10:01:36",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-09 10:01:54",
+        "timestamp": "2026-12-09 10:01:54",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-12-09 10:31:04",
+        "timestamp": "2026-12-09 10:31:04",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-12-09 10:50:16",
+        "timestamp": "2026-12-09 10:50:16",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-12-09 11:08:39",
+        "timestamp": "2026-12-09 11:08:39",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "101",
+        "device_time": "2026-12-09 11:55:35",
+        "timestamp": "2026-12-09 11:55:35",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-09 11:55:39",
+        "timestamp": "2026-12-09 11:55:39",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-12-09 12:31:16",
+        "timestamp": "2026-12-09 12:31:16",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-09 13:12:31",
+        "timestamp": "2026-12-09 13:12:31",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "1",
+        "device_time": "2026-12-09 13:14:13",
+        "timestamp": "2026-12-09 13:14:13",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-12-09 18:31:39",
+        "timestamp": "2026-12-09 18:31:39",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "11",
+        "device_time": "2026-12-09 18:35:40",
+        "timestamp": "2026-12-09 18:35:40",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-09 19:43:04",
+        "timestamp": "2026-12-09 19:43:04",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "101",
+        "device_time": "2026-12-09 19:51:58",
+        "timestamp": "2026-12-09 19:51:58",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-12-09 19:52:13",
+        "timestamp": "2026-12-09 19:52:13",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-09 21:34:01",
+        "timestamp": "2026-12-09 21:34:01",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-09 21:38:08",
+        "timestamp": "2026-12-09 21:38:08",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-10 09:53:52",
+        "timestamp": "2026-12-10 09:53:52",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-10 09:53:55",
+        "timestamp": "2026-12-10 09:53:55",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-10 09:53:57",
+        "timestamp": "2026-12-10 09:53:57",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-10 09:53:58",
+        "timestamp": "2026-12-10 09:53:58",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-10 10:09:29",
+        "timestamp": "2026-12-10 10:09:29",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-12-10 10:11:51",
+        "timestamp": "2026-12-10 10:11:51",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-10 10:41:44",
+        "timestamp": "2026-12-10 10:41:44",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-12-10 10:44:27",
+        "timestamp": "2026-12-10 10:44:27",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-12-10 10:48:15",
+        "timestamp": "2026-12-10 10:48:15",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-12-10 11:08:27",
+        "timestamp": "2026-12-10 11:08:27",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-10 11:38:11",
+        "timestamp": "2026-12-10 11:38:11",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "101",
+        "device_time": "2026-12-10 11:40:35",
+        "timestamp": "2026-12-10 11:40:35",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-10 12:56:59",
+        "timestamp": "2026-12-10 12:56:59",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "1",
+        "device_time": "2026-12-10 13:56:37",
+        "timestamp": "2026-12-10 13:56:37",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-10 17:14:09",
+        "timestamp": "2026-12-10 17:14:09",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-10 17:14:10",
+        "timestamp": "2026-12-10 17:14:10",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-12-10 18:32:52",
+        "timestamp": "2026-12-10 18:32:52",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-12-10 18:35:15",
+        "timestamp": "2026-12-10 18:35:15",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-12-10 18:56:42",
+        "timestamp": "2026-12-10 18:56:42",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-10 19:34:57",
+        "timestamp": "2026-12-10 19:34:57",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-10 19:35:00",
+        "timestamp": "2026-12-10 19:35:00",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-10 19:35:02",
+        "timestamp": "2026-12-10 19:35:02",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-10 19:35:04",
+        "timestamp": "2026-12-10 19:35:04",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-10 19:35:09",
+        "timestamp": "2026-12-10 19:35:09",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-10 19:35:11",
+        "timestamp": "2026-12-10 19:35:11",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-10 19:35:12",
+        "timestamp": "2026-12-10 19:35:12",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-10 19:35:16",
+        "timestamp": "2026-12-10 19:35:16",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-10 19:35:17",
+        "timestamp": "2026-12-10 19:35:17",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:17"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-10 19:35:21",
+        "timestamp": "2026-12-10 19:35:21",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:19"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-10 19:35:24",
+        "timestamp": "2026-12-10 19:35:24",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:19"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-10 19:35:27",
+        "timestamp": "2026-12-10 19:35:27",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:19"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-12-10 20:15:07",
+        "timestamp": "2026-12-10 20:15:07",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:19"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-10 21:42:16",
+        "timestamp": "2026-12-10 21:42:16",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:19"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-11 01:22:12",
+        "timestamp": "2026-12-11 01:22:12",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:19"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-12 09:45:55",
+        "timestamp": "2026-12-12 09:45:55",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:19"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-12 10:01:52",
+        "timestamp": "2026-12-12 10:01:52",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:19"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-12-12 10:37:31",
+        "timestamp": "2026-12-12 10:37:31",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:19"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "100",
+        "device_time": "2026-12-12 10:41:08",
+        "timestamp": "2026-12-12 10:41:08",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:19"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "102",
+        "device_time": "2026-12-12 10:47:42",
+        "timestamp": "2026-12-12 10:47:42",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:19"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-12 10:51:22",
+        "timestamp": "2026-12-12 10:51:22",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:19"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-12 11:52:49",
+        "timestamp": "2026-12-12 11:52:49",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:19"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-12-12 12:17:51",
+        "timestamp": "2026-12-12 12:17:51",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:19"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-12-12 18:16:07",
+        "timestamp": "2026-12-12 18:16:07",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:20:19"
+    },
+    {
+        "device_sn": "VDE2262500679",
+        "user_pin": "1",
+        "device_time": "2026-12-12 18:13:34",
+        "timestamp": "2026-12-12 18:13:34",
+        "status": "255",
+        "verify_type": "15",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:24:14"
+    },
+    {
+        "device_sn": "VDE2262500679",
+        "user_pin": "1",
+        "device_time": "2026-12-12 18:15:05",
+        "timestamp": "2026-12-12 18:15:05",
+        "status": "255",
+        "verify_type": "15",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:24:14"
+    },
+    {
+        "device_sn": "VDE2262500679",
+        "user_pin": "1",
+        "device_time": "2026-12-12 18:18:12",
+        "timestamp": "2026-12-12 18:18:12",
+        "status": "255",
+        "verify_type": "15",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:24:14"
+    },
+    {
+        "device_sn": "VDE2262500679",
+        "user_pin": "1",
+        "device_time": "2026-12-12 18:20:03",
+        "timestamp": "2026-12-12 18:20:03",
+        "status": "255",
+        "verify_type": "15",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:24:14"
+    },
+    {
+        "device_sn": "VDE2262500679",
+        "user_pin": "1",
+        "device_time": "2026-12-12 18:22:22",
+        "timestamp": "2026-12-12 18:22:22",
+        "status": "255",
+        "verify_type": "15",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:24:14"
+    },
+    {
+        "device_sn": "VDE2262500679",
+        "user_pin": "1",
+        "device_time": "2026-12-12 18:23:48",
+        "timestamp": "2026-12-12 18:23:48",
+        "status": "255",
+        "verify_type": "15",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:24:14"
+    },
+    {
+        "device_sn": "VDE2262500679",
+        "user_pin": "2",
+        "device_time": "2026-12-12 18:25:33",
+        "timestamp": "2026-12-12 18:25:33",
+        "status": "255",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:25:33"
+    },
+    {
+        "device_sn": "VDE2262500679",
+        "user_pin": "1",
+        "device_time": "2026-12-12 18:26:51",
+        "timestamp": "2026-12-12 18:26:51",
+        "status": "255",
+        "verify_type": "15",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:26:51"
+    },
+    {
+        "device_sn": "VDE2262500679",
+        "user_pin": "2",
+        "device_time": "2026-12-12 18:26:57",
+        "timestamp": "2026-12-12 18:26:57",
+        "status": "255",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:26:57"
+    },
+    {
+        "device_sn": "VDE2262500452",
+        "user_pin": "1",
+        "device_time": "2026-12-12 18:29:21",
+        "timestamp": "2026-12-12 18:29:21",
+        "status": "255",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-12 18:29:30"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-12-12 18:45:26",
+        "timestamp": "2026-12-12 18:45:26",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:37"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-12 18:51:14",
+        "timestamp": "2026-12-12 18:51:14",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:37"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-12 18:51:16",
+        "timestamp": "2026-12-12 18:51:16",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:37"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-12 19:02:31",
+        "timestamp": "2026-12-12 19:02:31",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:37"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-12 19:02:33",
+        "timestamp": "2026-12-12 19:02:33",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:37"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-12 20:36:48",
+        "timestamp": "2026-12-12 20:36:48",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:37"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-12 20:42:42",
+        "timestamp": "2026-12-12 20:42:42",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:37"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-12 21:30:48",
+        "timestamp": "2026-12-12 21:30:48",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:37"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-12 21:30:58",
+        "timestamp": "2026-12-12 21:30:58",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:37"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "51",
+        "device_time": "2026-12-13 10:03:06",
+        "timestamp": "2026-12-13 10:03:06",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:37"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-13 10:12:02",
+        "timestamp": "2026-12-13 10:12:02",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:37"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-13 10:12:04",
+        "timestamp": "2026-12-13 10:12:04",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:37"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-13 10:47:34",
+        "timestamp": "2026-12-13 10:47:34",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:38"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "57",
+        "device_time": "2026-12-13 10:47:43",
+        "timestamp": "2026-12-13 10:47:43",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:38"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "52",
+        "device_time": "2026-12-13 10:55:53",
+        "timestamp": "2026-12-13 10:55:53",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:38"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "101",
+        "device_time": "2026-12-13 11:37:11",
+        "timestamp": "2026-12-13 11:37:11",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:38"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "17",
+        "device_time": "2026-12-13 12:37:31",
+        "timestamp": "2026-12-13 12:37:31",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:38"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "55",
+        "device_time": "2026-12-13 12:52:53",
+        "timestamp": "2026-12-13 12:52:53",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:38"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-12-13 16:34:01",
+        "timestamp": "2026-12-13 16:34:01",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:38"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-12-13 17:58:31",
+        "timestamp": "2026-12-13 17:58:31",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:38"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-13 17:59:11",
+        "timestamp": "2026-12-13 17:59:11",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:38"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-13 18:28:31",
+        "timestamp": "2026-12-13 18:28:31",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:38"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "56",
+        "device_time": "2026-12-13 18:28:33",
+        "timestamp": "2026-12-13 18:28:33",
+        "status": "5",
+        "verify_type": "2",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:38"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-12-13 18:37:36",
+        "timestamp": "2026-12-13 18:37:36",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:38"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-12-13 18:39:15",
+        "timestamp": "2026-12-13 18:39:15",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:38"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-12-13 18:42:06",
+        "timestamp": "2026-12-13 18:42:06",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:38"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "18",
+        "device_time": "2026-12-13 18:44:37",
+        "timestamp": "2026-12-13 18:44:37",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:44:38"
+    },
+    {
+        "device_sn": "AFG3243600453",
+        "user_pin": "50",
+        "device_time": "2026-12-13 18:49:19",
+        "timestamp": "2026-12-13 18:49:19",
+        "status": "5",
+        "verify_type": "1",
+        "work_code": "0",
+        "received_at": "2026-12-13 18:49:21"
+    }
+]

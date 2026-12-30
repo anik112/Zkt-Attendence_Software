@@ -41,8 +41,9 @@
             this.txtDateOfRTA = new System.Windows.Forms.TextBox();
             this.label1 = new System.Windows.Forms.Label();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.label3 = new System.Windows.Forms.Label();
+            this.txtToTime = new System.Windows.Forms.TextBox();
+            this.txtFromTime = new System.Windows.Forms.TextBox();
             this.panel2 = new System.Windows.Forms.Panel();
             this.dgnBtnProcess = new System.Windows.Forms.Button();
             this.txtToDate = new System.Windows.Forms.TextBox();
@@ -56,7 +57,7 @@
             this.menuBar = new System.Windows.Forms.MenuStrip();
             this.fileHeadMenu = new System.Windows.Forms.ToolStripMenuItem();
             this.menuFileAddDevice = new System.Windows.Forms.ToolStripMenuItem();
-            this.label3 = new System.Windows.Forms.Label();
+            this.timeWise = new System.Windows.Forms.CheckBox();
             btnClear = new System.Windows.Forms.Button();
             this.groupPan01.SuspendLayout();
             this.groupBox1.SuspendLayout();
@@ -204,8 +205,8 @@
             // groupBox2
             // 
             this.groupBox2.Controls.Add(this.label3);
-            this.groupBox2.Controls.Add(this.textBox2);
-            this.groupBox2.Controls.Add(this.textBox1);
+            this.groupBox2.Controls.Add(this.txtToTime);
+            this.groupBox2.Controls.Add(this.txtFromTime);
             this.groupBox2.Controls.Add(this.panel2);
             this.groupBox2.Controls.Add(this.txtToDate);
             this.groupBox2.Controls.Add(this.lblToDate);
@@ -218,25 +219,36 @@
             this.groupBox2.TabStop = false;
             this.groupBox2.Text = "From ZKT";
             // 
-            // textBox2
+            // label3
             // 
-            this.textBox2.AccessibleName = "txtToTime";
-            this.textBox2.Location = new System.Drawing.Point(179, 53);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(72, 22);
-            this.textBox2.TabIndex = 23;
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Lucida Sans", 8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.Location = new System.Drawing.Point(199, 9);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(33, 14);
+            this.label3.TabIndex = 24;
+            this.label3.Text = "Time";
             // 
-            // textBox1
+            // txtToTime
             // 
-            this.textBox1.AccessibleName = "txtFromTime";
-            this.textBox1.Location = new System.Drawing.Point(179, 27);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(72, 22);
-            this.textBox1.TabIndex = 22;
+            this.txtToTime.AccessibleName = "txtToTime";
+            this.txtToTime.Location = new System.Drawing.Point(179, 53);
+            this.txtToTime.Name = "txtToTime";
+            this.txtToTime.Size = new System.Drawing.Size(72, 22);
+            this.txtToTime.TabIndex = 23;
+            // 
+            // txtFromTime
+            // 
+            this.txtFromTime.AccessibleName = "txtFromTime";
+            this.txtFromTime.Location = new System.Drawing.Point(179, 27);
+            this.txtFromTime.Name = "txtFromTime";
+            this.txtFromTime.Size = new System.Drawing.Size(72, 22);
+            this.txtFromTime.TabIndex = 22;
             // 
             // panel2
             // 
             this.panel2.BackColor = System.Drawing.SystemColors.ButtonShadow;
+            this.panel2.Controls.Add(this.timeWise);
             this.panel2.Controls.Add(this.dgnBtnProcess);
             this.panel2.Location = new System.Drawing.Point(13, 81);
             this.panel2.Name = "panel2";
@@ -248,7 +260,7 @@
             this.dgnBtnProcess.AccessibleName = "btnProcess";
             this.dgnBtnProcess.BackColor = System.Drawing.SystemColors.Control;
             this.dgnBtnProcess.Font = new System.Drawing.Font("Lucida Sans", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dgnBtnProcess.Location = new System.Drawing.Point(53, 5);
+            this.dgnBtnProcess.Location = new System.Drawing.Point(81, 5);
             this.dgnBtnProcess.Name = "dgnBtnProcess";
             this.dgnBtnProcess.Size = new System.Drawing.Size(144, 33);
             this.dgnBtnProcess.TabIndex = 3;
@@ -387,15 +399,16 @@
             this.menuFileAddDevice.Text = "&Add Device";
             this.menuFileAddDevice.Click += new System.EventHandler(this.menuFileAddDevice_Click);
             // 
-            // label3
+            // timeWise
             // 
-            this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Lucida Sans", 8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(199, 12);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(33, 14);
-            this.label3.TabIndex = 24;
-            this.label3.Text = "Time";
+            this.timeWise.AutoSize = true;
+            this.timeWise.ForeColor = System.Drawing.Color.Yellow;
+            this.timeWise.Location = new System.Drawing.Point(10, 15);
+            this.timeWise.Name = "timeWise";
+            this.timeWise.Size = new System.Drawing.Size(58, 17);
+            this.timeWise.TabIndex = 4;
+            this.timeWise.Text = "Time";
+            this.timeWise.UseVisualStyleBackColor = true;
             // 
             // WindowFrom
             // 
@@ -416,6 +429,7 @@
             this.Name = "WindowFrom";
             this.Text = "Copyright @ 2009 Maintenance By DATADSS";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.WindowFrom_FormClosing);
+            this.Load += new System.EventHandler(this.WindowFrom_Load);
             this.groupPan01.ResumeLayout(false);
             this.groupPan01.PerformLayout();
             this.groupBox1.ResumeLayout(false);
@@ -425,6 +439,7 @@
             this.groupBox2.ResumeLayout(false);
             this.groupBox2.PerformLayout();
             this.panel2.ResumeLayout(false);
+            this.panel2.PerformLayout();
             this.menuBar.ResumeLayout(false);
             this.menuBar.PerformLayout();
             this.ResumeLayout(false);
@@ -457,8 +472,9 @@
         private System.Windows.Forms.MenuStrip menuBar;
         private System.Windows.Forms.ToolStripMenuItem fileHeadMenu;
         private System.Windows.Forms.ToolStripMenuItem menuFileAddDevice;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox txtToTime;
+        private System.Windows.Forms.TextBox txtFromTime;
         private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.CheckBox timeWise;
     }
 }

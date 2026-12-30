@@ -13,7 +13,7 @@
     <OutputType>WinExe</OutputType>
     <RootNamespace>ZktAttendence</RootNamespace>
     <AssemblyName>ZktAttendence</AssemblyName>
-    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <Deterministic>true</Deterministic>
@@ -133,6 +133,7 @@
     <Compile Include="CoreService\CoreZkt.cs" />
     <Compile Include="Core\AttendenceDataWriteInDatabase.cs" />
     <Compile Include="Core\AttendenceDataWriteInTxt.cs" />
+    <Compile Include="Core\CoreZktClass_Test.cs" />
     <Compile Include="Core\CoreZktClass.cs" />
     <Compile Include="Core\UpdateInDatabase.cs" />
     <Compile Include="Master.cs" />
